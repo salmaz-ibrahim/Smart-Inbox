@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+credentials.json
+requirements.txt
+token.pkl
+temp.py
+tests.py
+emails.json
+remaining_emails.json
+removed_emails.json
